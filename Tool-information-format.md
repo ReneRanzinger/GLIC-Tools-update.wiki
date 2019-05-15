@@ -16,4 +16,15 @@ On the top level the JSON consists of a list of tool information objects. That a
 However both solutions (one file for multiple tools on the same domain; or one file for each tool) are valid.
 
 ## Tool information object
-The tools information object describes a single tool and its information.
+The tools information object describes a single tool and its information. The individual information pieces are described in the following sub-chapters.
+
+
+### General information
+```
+...
+"name":"Tool name",
+"version":"1.0b",
+"description":"A short description of the tool.",
+"webpage":"http://some-url.org",
+...
+```
