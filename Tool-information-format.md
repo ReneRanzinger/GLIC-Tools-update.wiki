@@ -4,3 +4,10 @@ For each tool a tool developer provides a JSON file describing the tool on their
 * [example for repositry](../tree/master/JSON/example.repository.json)
 
 ## JSON format
+`[
+    { // Tool information object }
+    ...
+]`
+On the top level the JSON consists of a list of tool information objects. That allows multiple tools to be described within the same file. This aspect has advantages for websites or web portals that provide multiple tools but do not want to maintain individual files for each tool. Examples of such websites are:
+* [RINGS portal at SOKA university](http://rings.t.soka.ac.jp)
+* [ExPASy - SIB Bioinformatics Resource Portal](https://www.expasy.org/)
