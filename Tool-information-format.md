@@ -30,10 +30,20 @@ The tools information object describes a single tool and its information. The in
 "last_updage":"2019-05-13T20:49:31Z",
 ...
 ```
-The `tool_type` specifies what kind of tool is described in a tool information object. There are three possible values: software, database and repository.
-
+* The `tool_type` specifies what kind of tool is described in a tool information object. There are three possible values: software, database and repository.  
 _The `tool_type` is mandatory for a tool information object. Tools with missing type or an unknown type value will be ignored._
 
-The **name** contains the name of the software.
+* The `name` contains the name of the software.  
+_The `name` is mandatory for a tool information object. The length is restricted to 30 characters._
 
-_The name is mandatory for a tool information object. The length is restricted to 30 characters._
+* The `version` provides the version number of the tool that can be found on the specified webpage. If the webpage provides several versions (e.g. several version of a software for download) the latest version should be given.  
+_The `version` is optional. The length is restricted to 20 characters._
+
+* The `description` contains an extended description of the software and its functionality.  
+_The `description` is optional. The length is restricted to 1000 characters. Also note that no HTML or other markup is allowed._
+
+* The `webpage` is a URL that points to the tool. This can either be the homepage of the web database or repository or the webpage of the tool. A link to a source code repository (e.g. GitHub) is valid as well.  
+_The `webpage` is mandatory for a tool information object. The webpage should have the same domain as the JSON file with the tool information._
+
+* The `last_update` field contains the date of the last change. In case of a software tool this would be the release date. In case of a web database or repository the last date and entry was added or modified.  
+_The `last_update` is mandatory for a tool information object. The data is given in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601).
