@@ -30,9 +30,9 @@ The tools information object describes a single tool and its information. The in
 "last_updage":"2019-05-13T20:49:31Z",
 ...
 ```
-The **tool_type** specifies what kind of tool is described in a tool information object. There are three possible values: software, database and repository.
+The `tool_type` specifies what kind of tool is described in a tool information object. There are three possible values: software, database and repository.
 
-_The tool type is mandatory for a tool information object. Tools with missing type or an unknown type value will be ignored._
+_The `tool_type` is mandatory for a tool information object. Tools with missing type or an unknown type value will be ignored._
 
 The **name** contains the name of the software.
 
