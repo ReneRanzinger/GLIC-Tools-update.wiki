@@ -46,4 +46,4 @@ _The `description` is optional. The length is restricted to 1000 characters. Als
 _The `webpage` is mandatory for a tool information object. The webpage should have the same domain as the JSON file with the tool information._
 
 * The `last_update` field contains the date of the last change. In case of a software tool this would be the release date. In case of a web database or repository the last date and entry was added or modified.  
-_The `last_update` is mandatory for a tool information object. The data is given in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601).
+_The `last_update` is mandatory for a tool information object. The data is given in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601)._
