@@ -54,13 +54,13 @@ The funding section of the tool information object provides a list of grants use
 ```
 ...
 "funding":[
-  {
-    "agency":"NIGMS",
-    "grant":"8P41GM103490",
-    "url":"https://projectreporter.nih.gov/project_info_description.cfm?projectnumber=8P41GM103490-10",
-    "start":"2019-05-01T20:49:31Z",
-    "end":"2021-05-30T20:49:31Z"
-  }
+    {
+        "agency":"NIGMS",
+        "grant":"8P41GM103490",
+        "url":"https://projectreporter.nih.gov/project_info_description.cfm?projectnumber=8P41GM103490-10",
+        "start":"2019-05-01T20:49:31Z",
+        "end":"2021-05-30T20:49:31Z"
+    }
 ],
 ...
 ```
@@ -82,12 +82,12 @@ The contact section consists of at least one entry with the details of a person 
 ```
 ...
 "contact":[
-  {
-     "name":"Rene Ranzinger",
-     "email":"rene@ccrc.uga.edu",
-     "phone":"(+1)760 123 4567",
-     "affiliation":"Complex Carbohydrate Research Center"
-  }
+    {
+        "name":"Rene Ranzinger",
+        "email":"rene@ccrc.uga.edu",
+        "phone":"(+1)760 123 4567",
+        "affiliation":"Complex Carbohydrate Research Center"
+    }
 ],
 ...
 ```
@@ -110,8 +110,8 @@ The keyword list contains a series of string describing the tool and its functio
 ```
 ...
 "keywords":[
-  "mass spectrometry annotation",
-  ...
+    "mass spectrometry annotation",
+    ...
 ],
 ...
 ```
@@ -121,13 +121,18 @@ The source code section contains information about the accessibility of the sour
 ```
 ...
 "source_code":{
-  "availability":"open",
-  "url":"https://github.com/glygener",
-  "license":{
-    "name":"GNU General Public License version 2",
-    "abbr":"GPLv3",
-    "url":"https://www.gnu.org/licenses/gpl-3.0.en.html"
-  }
+    "availability":"open",
+    "url":"https://github.com/glygener",
+    "license":{
+        "name":"GNU General Public License version 2",
+        "abbr":"GPLv3",
+        "url":"https://www.gnu.org/licenses/gpl-3.0.en.html"
+    }
 }
 ...
 ```
+
+* The `availability` field classifies if the source code can be accessed. Possible values are "open" (source code is freely available), "propriety" (source code is not available for the general public), and "request" (source code is available on request). 
+_The `availability` field is mandatory._
+
+*
