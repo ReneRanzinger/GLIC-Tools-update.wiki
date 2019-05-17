@@ -46,7 +46,7 @@ _The `description` is optional. The length is restricted to 1000 characters. Als
 _The `webpage` is mandatory for a tool information object. The webpage should have the same domain as the JSON file with the tool information._
 
 * The `last_update` field contains the date of the last change. In case of a software tool this would be the release date. In case of a web database or repository the last date and entry was added or modified.  
-_The `last_update` is mandatory for a tool information object. The data is given in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601)._
+_The `last_update` is mandatory for a tool information object. The date is given in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) format._
 
 ## Funding
 The funding section of the tool information object provides a list of grants used to fund the work on the project. Please note that only ongoing funding should be listed. Each tool can provide a complete list of all previous funding on their webpage. If the tool is currently not supported by funding the `funding` section is missing in the JSON file.
@@ -66,3 +66,42 @@ The funding section of the tool information object provides a list of grants use
 ```
 * The `agency` provides the name of the funding agency providing the funds.  
 _The `agency` field is mandatory for a funding entry. The length of the field is restricted to 30 characters._
+
+* The `grant` field provides the grant number.  
+_The `grant` field is optional. The length of the field is restricted to 30 characters._
+
+* The `url` field provides a link to the description of the grant. If the funding agency does not provide public descriptions or the grant number is not to be revealed the link can also point to the webpage of the funding agency.
+_The `url` field is mandatory._
+
+* The `start` and `end` field provide the start and end date of the funding period. 
+_The `start` and `end` field are mandatory. The dates are given in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) format. The Since only current funds should be listed the end data has to be in the future._
+
+## Contact
+The contact section consists of at least one entry with the details of a person to contact in case for inquiries about the tool.
+
+```
+...
+"contact":[
+  {
+     "name":"Rene Ranzinger",
+     "email":"rene@ccrc.uga.edu",
+     "phone":"(+1)760 123 4567",
+     "affiliation":"Complex Carbohydrate Research Center"
+  }
+],
+...
+```
+
+* The `name` field provides the name of the contact person.  
+_The `name` field is mandatory for a contact entry. The length of the field is restricted to 50 characters._
+
+* The `email` field provides an email address to be used for contact.  
+_The `email` field is mandatory for a contact entry. The length of the field is restricted to 50 characters._
+
+* The `phone` field provides a contact phone number.  
+_The `phone` field is optional. The length of the field is restricted to 20 characters._
+
+* The `affiliation` field provides the name of the institution the contact person works with.  
+_The `affiliation field is optional. The length of the field is restricted to 50 characters._
+
+## Keywords
