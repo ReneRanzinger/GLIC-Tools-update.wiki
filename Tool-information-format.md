@@ -17,7 +17,7 @@ On the top level the JSON consists of a list of [tool information objects](#tool
 However both solutions (one file for multiple tools on the same domain; or one file for each tool) are valid.
 
 ## Tool information object
-The tools information object describes a single tool and its information. The individual information pieces are described in the following sub-chapters. There is a list of [basic information] (#basic-information), [funding list](#funding), [keywords](#keywords), [contact details](#contact-details) and [source code accessibility](#source-code). In addition there are information that are specific to [software tools](#software) and [databases/repositories](#database-and-repository).
+The tools information object describes a single tool and its information. The individual information pieces are described in the following sub-chapters. There is a list of [basic information](#basic-information), [funding list](#funding), [keywords](#keywords), [contact details](#contact-details) and [source code accessibility](#source-code). In addition there are information that are specific to [software tools](#software) and [databases/repositories](#database-and-repository).
 
 ### Basic information
 ```
@@ -30,3 +30,8 @@ The tools information object describes a single tool and its information. The in
 "last_updage":"2019-05-13T20:49:31Z",
 ...
 ```
+The **tool_type** specifies what kind of tool is described in a tool information object. There are three possible values: software, database and repository. 
+_The tool type is mandatory for a tool information object. Tools with missing type or an unknown type value will be ignored._
+
+The **name** contains the name of the software.
+_The name is mandatory for a tool information object. The length is restricted to 30 characters._
