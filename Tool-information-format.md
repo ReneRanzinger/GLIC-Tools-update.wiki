@@ -47,3 +47,22 @@ _The `webpage` is mandatory for a tool information object. The webpage should ha
 
 * The `last_update` field contains the date of the last change. In case of a software tool this would be the release date. In case of a web database or repository the last date and entry was added or modified.  
 _The `last_update` is mandatory for a tool information object. The data is given in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601)._
+
+## Funding
+The funding section of the tool information object provides a list of grants used to fund the work on the project. Please note that only ongoing funding should be listed. Each tool can provide a complete list of all previous funding on their webpage. If the tool is currently not supported by funding the `funding` section is missing in the JSON file.
+
+```
+...
+"funding":[
+  {
+    "agency":"NIGMS",
+    "grant":"8P41GM103490",
+    "url":"https://projectreporter.nih.gov/project_info_description.cfm?projectnumber=8P41GM103490-10",
+    "start":"2019-05-01T20:49:31Z",
+    "end":"2021-05-30T20:49:31Z"
+  }
+],
+...
+```
+* The `agency` provides the name of the funding agency providing the funds.  
+_The `agency` field is mandatory for a funding entry. The length of the field is restricted to 30 characters._
