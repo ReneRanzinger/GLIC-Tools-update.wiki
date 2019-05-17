@@ -105,3 +105,29 @@ _The `phone` field is optional. The length of the field is restricted to 20 char
 _The `affiliation field is optional. The length of the field is restricted to 50 characters._
 
 ## Keywords
+The keyword list contains a series of string describing the tool and its functionality. The list of possible keywords is dictionary controlled and any other string will be ignored. The dictionary can be found in the [repository](../tree/master/dictionary/keyword.txt). To add a new keyword simply create a request [issue](../issues) in this repository. The keyword section is optional but its recommended to provide at least one keyword.
+
+```
+...
+"keywords":[
+  "mass spectrometry annotation",
+  ...
+],
+...
+```
+## Source code
+The source code section contains information about the accessibility of the source code. The section is mandatory.
+
+```
+...
+"source_code":{
+  "availability":"open",
+  "url":"https://github.com/glygener",
+  "license":{
+    "name":"GNU General Public License version 2",
+    "abbr":"GPLv3",
+    "url":"https://www.gnu.org/licenses/gpl-3.0.en.html"
+  }
+}
+...
+```
