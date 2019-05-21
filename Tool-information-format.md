@@ -135,4 +135,64 @@ The source code section contains information about the accessibility of the sour
 * The `availability` field classifies if the source code can be accessed. Possible values are "open" (source code is freely available), "propriety" (source code is not available for the general public), and "request" (source code is available on request). 
 _The `availability` field is mandatory._
 
-*
+* The `url` field provides the link to the source code if `availability` is set to "open".  
+_The `url` field is optional but must be provided if availability is set to open._
+
+* The `license` object provides information under which source code license the code is available. The object might be present even if `availibility` is set to "propriety" or "request". The object is of type [license](#license)  
+_The `license` object is optional._
+
+## License
+A license object is used to provide information about the type of license used to provide the source code or the data of a tool.
+
+```
+...
+"license":{
+    "name":"GNU General Public License version 2",
+    "abbr":"GPLv3",
+    "url":"https://www.gnu.org/licenses/gpl-3.0.en.html"
+}
+...
+```
+* The `name` field provides the full name of the license. 
+_The `name` field is mandatory and restricted to 50 characters._
+
+* The `abbr` field provides the abbreviated name of the license.  
+_The `abbr` field is optional. If present it is restricted to 15 characters._
+
+* The `url` field provides a web link to a webpage with detailed information about the license.  
+_The `url` field is mandatory._
+
+## Software
+The software specific information applies for all software tools such as:
+* Stand alone applications
+* Web applications
+* Web service APIs
+* Scripts
+* Program libraries
+
+```
+...
+"software_type":"Stand alone application",
+...
+```
+
+* The `software_type` field contains the type of software. Valid values are "Stand alone application", "Web application", "Web service API", "Script", and "Program library".
+_The `software_type` field is mandatory for all software tools._
+
+## Database and repository
+In this section the additional information related to databases and repositories is described.
+
+```
+"license_data":{
+    "name":"Attribution-NonCommercial-NoDerivs 3.0 Unported",
+    "abbr":"CC BY-NC-ND 3.0",
+    "url":"https://creativecommons.org/licenses/by-nc-nd/3.0/deed.en_US"
+},
+"data":[
+    {
+        "type":"Glycan structures",
+        "count":3000
+    },
+    ...
+]       
+```
