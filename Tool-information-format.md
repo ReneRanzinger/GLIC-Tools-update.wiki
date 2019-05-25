@@ -27,7 +27,7 @@ The tools information object describes a single tool and its information. The in
 "version":"1.0b",
 "description":"A short description of the tool.",
 "webpage":"http://some-url.org",
-"last_updage":"2019-05-13T20:49:31Z",
+"last_update":"2019-05-13T20:49:31Z",
 ...
 ```
 * The `tool_type` specifies what kind of tool is described in a tool information object. There are three possible values: software, database and repository.  
@@ -70,10 +70,10 @@ _The `agency` field is mandatory for a funding entry. The length of the field is
 * The `grant` field provides the grant number.  
 _The `grant` field is optional. The length of the field is restricted to 30 characters._
 
-* The `url` field provides a link to the description of the grant. If the funding agency does not provide public descriptions or the grant number is not to be revealed the link can also point to the webpage of the funding agency.
+* The `url` field provides a link to the description of the grant. If the funding agency does not provide public descriptions or the grant number is not to be revealed the link can also point to the webpage of the funding agency.  
 _The `url` field is mandatory._
 
-* The `start` and `end` field provide the start and end date of the funding period. 
+* The `start` and `end` field provide the start and end date of the funding period.  
 _The `start` and `end` field are mandatory. The dates are given in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) format. The Since only current funds should be listed the end data has to be in the future._
 
 ## Contact
@@ -85,7 +85,7 @@ The contact section consists of at least one entry with the details of a person 
     {
         "name":"Rene Ranzinger",
         "email":"rene@ccrc.uga.edu",
-        "phone":"(+1)760 123 4567",
+        "phone":"(+1)760-123-4567",
         "affiliation":"Complex Carbohydrate Research Center"
     }
 ],
@@ -99,7 +99,7 @@ _The `name` field is mandatory for a contact entry. The length of the field is r
 _The `email` field is mandatory for a contact entry. The length of the field is restricted to 50 characters._
 
 * The `phone` field provides a contact phone number.  
-_The `phone` field is optional. The length of the field is restricted to 20 characters._
+_The `phone` field is optional. The length of the field is restricted to 20 characters. International phone format should be used._
 
 * The `affiliation` field provides the name of the institution the contact person works with.  
 _The `affiliation` field is optional. The length of the field is restricted to 50 characters._
@@ -140,27 +140,6 @@ _The `url` field is optional but must be provided if availability is set to open
 
 * The `license` object provides information under which source code license the code is available. The object might be present even if `availibility` is set to "propriety" or "request". The object is of type [license](#license).  
 _The `license` object is optional._
-
-## License
-A license object is used to provide information about the type of license used to provide the source code or the data of a tool.
-
-```
-...
-"license":{
-    "name":"GNU General Public License version 2",
-    "abbr":"GPLv3",
-    "url":"https://www.gnu.org/licenses/gpl-3.0.en.html"
-}
-...
-```
-* The `name` field provides the full name of the license.  
-_The `name` field is mandatory and restricted to 50 characters._
-
-* The `abbr` field provides the abbreviated name of the license.  
-_The `abbr` field is optional. If present it is restricted to 15 characters._
-
-* The `url` field provides a web link to a webpage with detailed information about the license.  
-_The `url` field is mandatory._
 
 ## Software
 The software specific information applies for all software tools such as:
@@ -218,3 +197,24 @@ _The `type` property is mandatory._
 
 * The `count` property provides the numerical value for the type.  
 _The `count` property is mandatory._
+
+## License
+A license object is used to provide information about the type of license used to provide the source code or the data of a tool.
+
+```
+...
+"license":{
+    "name":"GNU General Public License version 2",
+    "abbr":"GPLv3",
+    "url":"https://www.gnu.org/licenses/gpl-3.0.en.html"
+}
+...
+```
+* The `name` field provides the full name of the license.  
+_The `name` field is mandatory and restricted to 50 characters._
+
+* The `abbr` field provides the abbreviated name of the license.  
+_The `abbr` field is optional. If present it is restricted to 15 characters._
+
+* The `url` field provides a web link to a webpage with detailed information about the license.  
+_The `url` field is mandatory._
