@@ -196,3 +196,25 @@ In this section the additional information related to databases and repositories
     ...
 ]       
 ```
+
+* The `license_data` object provides information under which license the data is available. The object is of type [license](#license). Although this property is optional its discouraged to not provide a license. Not having a license created insecurity for the user since by default databases fall under copyright protection.  
+_The `license_data` object is optional._
+
+* The `data` object is a list of key values to indicated the amount of data present in the database. This list stores a number of [data](#data) values. It is not recommended to provide more than 3 values since consumers might ignore additional values.  
+_The `data` object is optional._
+
+## Data
+A data object is used to provide a numerical value about the amount of data present in a database or repository.
+```
+...
+{
+    "type":"Glycan structures",
+    "count":3000
+}
+...
+```
+* The `type` property specifies the type of numerical value (e.g. glycan structures, proteins, data sets). The value is dictionary controlled.  
+_The `type` property is mandatory._
+
+* The `count` property provides the numerical value for the type.  
+_The `count` property is mandatory._
