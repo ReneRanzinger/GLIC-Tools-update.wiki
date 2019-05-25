@@ -102,7 +102,7 @@ _The `email` field is mandatory for a contact entry. The length of the field is 
 _The `phone` field is optional. The length of the field is restricted to 20 characters._
 
 * The `affiliation` field provides the name of the institution the contact person works with.  
-_The `affiliation field is optional. The length of the field is restricted to 50 characters._
+_The `affiliation` field is optional. The length of the field is restricted to 50 characters._
 
 ## Keywords
 The keyword list contains a series of string describing the tool and its functionality. The list of possible keywords is dictionary controlled and any other string will be ignored. The dictionary can be found in the [repository](../tree/master/dictionary/keyword.txt). To add a new keyword simply create a request [issue](../issues) in this repository. The keyword section is optional but its recommended to provide at least one keyword.
@@ -132,13 +132,13 @@ The source code section contains information about the accessibility of the sour
 ...
 ```
 
-* The `availability` field classifies if the source code can be accessed. Possible values are "open" (source code is freely available), "propriety" (source code is not available for the general public), and "request" (source code is available on request). 
+* The `availability` field classifies if the source code can be accessed. Possible values are "open" (source code is freely available), "propriety" (source code is not available for the general public), and "request" (source code is available on request).  
 _The `availability` field is mandatory._
 
 * The `url` field provides the link to the source code if `availability` is set to "open".  
 _The `url` field is optional but must be provided if availability is set to open._
 
-* The `license` object provides information under which source code license the code is available. The object might be present even if `availibility` is set to "propriety" or "request". The object is of type [license](#license)  
+* The `license` object provides information under which source code license the code is available. The object might be present even if `availibility` is set to "propriety" or "request". The object is of type [license](#license).  
 _The `license` object is optional._
 
 ## License
@@ -153,7 +153,7 @@ A license object is used to provide information about the type of license used t
 }
 ...
 ```
-* The `name` field provides the full name of the license. 
+* The `name` field provides the full name of the license.  
 _The `name` field is mandatory and restricted to 50 characters._
 
 * The `abbr` field provides the abbreviated name of the license.  
@@ -176,7 +176,7 @@ The software specific information applies for all software tools such as:
 ...
 ```
 
-* The `software_type` field contains the type of software. Valid values are "Stand alone application", "Web application", "Web service API", "Script", and "Program library".
+* The `software_type` field contains the type of software. Valid values are **Stand alone application**, **Web application**, **Web service API**, **Script**, or **Program library**.
 _The `software_type` field is mandatory for all software tools._
 
 ## Database and repository
@@ -213,7 +213,7 @@ A data object is used to provide a numerical value about the amount of data pres
 }
 ...
 ```
-* The `type` property specifies the type of numerical value (e.g. glycan structures, proteins, data sets). The value is dictionary controlled.  
+* The `type` property specifies the type of numerical value (e.g. glycan structures, proteins, data sets). The list of possible keywords is dictionary controlled and any other string will be ignored. The dictionary can be found in the [repository](../tree/master/dictionary/data_type.txt). To add a new keyword simply create a request [issue](../issues) in this repository. The keyword section is optional but its recommended to provide at least one keyword.
 _The `type` property is mandatory._
 
 * The `count` property provides the numerical value for the type.  
