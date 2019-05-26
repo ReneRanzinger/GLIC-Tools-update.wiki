@@ -16,6 +16,3 @@ Once per week the GLIC update script will download the newest information files 
   * Parse all tool information objects in the file.
   * Write the tool in the tools store.
   * If any of this steps fail send a notification email to the GLIC admin and the contact email provided in the tool registry.
-
-## GLIC tools webpage
-In difference to the old version the GLIC tools pages will no longer be static files but be generated out of the tools store.
